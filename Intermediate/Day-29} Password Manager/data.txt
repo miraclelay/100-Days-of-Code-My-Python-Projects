@@ -1,0 +1,23 @@
+2,2,2
+1,1,1
+3,3,3
+,,
+,,
+,,
+|mirac.kavakli3@gmail.com|
+|mirac.kavakli3@gmail.com|
+|mirac.kavakli3@gmail.com|
+|mirac.kavakli3@gmail.com|
+|mirac.kavakli3@gmail.com|
+|mirac.kavakli3@gmail.com|
+|mirac.kavakli3@gmail.com|
+twitter|mirac.kavakli3@gmail.com|123456
+132|mirac.kavakli3@gmail.com|
+1|mirac.kavakli3@gmail.com|1
+instagram|mirac.kavakli3@gmail.com|+yT$q$6HJM49aFMa)
+{}{}{
+    "Amazon": {
+        "email": "mirac.kavakli3@gmail.com",
+        "password": "0+MWe&Y3wd%f3%g"
+    }
+}

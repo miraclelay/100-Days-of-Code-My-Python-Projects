@@ -1,6 +1,6 @@
 # Python Projects 
 
-I'm a Business Analyst who uses Python to turn requirements into working prototypes. This portfolio follows three simple rules through the code: keep the record, find the right entry, and remember what still needs review.
+I’m currently learning Python through hands-on projects. In this repository, I practice turning requirements into working prototypes, applying business rules, and working with CSV and JSON data. My goal is to use Python to compare records, identify discrepancies, and automate repetitive tasks.
 
 [Featured projects](#featured-projects) · [Project previews](#project-previews) · [System workflows](#system-workflows) · [Full project index](#beginner) · [Run a project](#running-a-project)
 

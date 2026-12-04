@@ -93,14 +93,13 @@ def save():
 
 window = Tk()
 window.title("Password Manager")
-window.minsize(400,300)
-window.config(padx = 20, pady = 20)
-
+window.minsize(400, 300)
+window.config(padx=20, pady=20)
 
 canvas = Canvas(height=200, width=200)
-logo_img=PhotoImage(file="logo.png")
+logo_img = PhotoImage(file="logo.png")
 canvas.create_image(100, 100, image=logo_img)
-canvas.grid(row=0, column=1)
+canvas.grid(row=0, column=1, columnspan=2)
 
 website_label = Label(text="Website:")
 website_label.grid(row=1, column=0)
@@ -111,28 +110,25 @@ email_label.grid(row=2, column=0)
 password_label = Label(text="Password:")
 password_label.grid(row=3, column=0)
 
+website_entry = Entry(width=24)
+website_entry.grid(row=1, column=1, sticky="ew")
 
-website_entry = Entry(width=17)
-website_entry.grid(row=1, column=1)
+email_entry = Entry(width=31)
+email_entry.grid(row=2, column=1)
+email_entry.insert(0, "mirac.kavakli3@gmail.com")
 
+password_entry = Entry(width=24)
+password_entry.grid(row=3, column=1, sticky="ew")
 
+search_button = Button(text="Search", width=18, command=find_password)
+search_button.grid(row=1, column=2, sticky="ew", padx=(6, 0))
 
-email_entry = Entry(width=35)
-email_entry.grid(row=2, column=1, columnspan=2)
-email_entry.insert(0,"mirac.kavakli3@gmail.com")
+gen_pass_button = Button(
+    text="Generate Password", width=18, command=generate_password
+)
+gen_pass_button.grid(row=3, column=2, sticky="ew", padx=(6, 0))
 
-
-password_entry = Entry(width=17)
-password_entry.grid(row=3, column=1)
-
-
-gen_pass_button=Button(text="Generate Password", command=generate_password)
-gen_pass_button.grid(row=3, column=2)
-
-add_button=Button(text="Add", width=30, command=save)
-add_button.grid(row=4, column=1, columnspan=2)
-
-search_button = Button(text="Search", command=find_password)
-search_button.grid(row=1, column=2)
+add_button = Button(text="Add", command=save)
+add_button.grid(row=4, column=1, columnspan=2, sticky="ew")
 
 window.mainloop()

@@ -100,12 +100,11 @@ flowchart LR
 | 30 | [NATO Alphabet and BMI Calculator](Intermediate/Day-30%7D%20NATO%20Alphabet%20and%20BMI%20Calculator/) | Input validation and exception handling |
 | 31 | [Flash Cards](Intermediate/Day-31%7D%20Flash%20Cards/) | Tkinter, CSV files, and progress tracking |
 
-## Intermediate
+## Intermediate+
 
 | Day | Project | Topics |
 | --- | --- | --- |
-| 33 | [Flash Cards](Intermediate+/Day-32%7D%20Automated%20Birthday%20Wisher/) | SMTP, Automation, Scheduling |
-
+| 32 | [Automated Birthday Wisher](Intermediate%2B/Day-32%7D%20Automated%20Birtday%20Wisher/) | SMTP, Automation, Scheduling |
 
 ## Running a project
 

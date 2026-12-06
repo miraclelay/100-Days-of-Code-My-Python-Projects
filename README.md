@@ -100,6 +100,13 @@ flowchart LR
 | 30 | [NATO Alphabet and BMI Calculator](Intermediate/Day-30%7D%20NATO%20Alphabet%20and%20BMI%20Calculator/) | Input validation and exception handling |
 | 31 | [Flash Cards](Intermediate/Day-31%7D%20Flash%20Cards/) | Tkinter, CSV files, and progress tracking |
 
+## Intermediate
+
+| Day | Project | Topics |
+| --- | --- | --- |
+| 33 | [Flash Cards](Intermediate+/Day-32%7D%20Automated%20Birthday%20Wisher/) | SMTP, Automation, Scheduling |
+
+
 ## Running a project
 
 Open the project folder and run `python main.py`. If the script has a different name, use that filename instead. For Flash Cards, install pandas first with `python -m pip install pandas`.

@@ -104,7 +104,8 @@ flowchart LR
 
 | Day | Project | Topics |
 | --- | --- | --- |
-| 32 | [Automated Birthday Wisher](Intermediate%2B/Day-32%7D%20Automated%20Birtday%20Wisher/) | SMTP, Automation, Scheduling |
+| 32 | [Automated Birthday Wisher](./Day-32%7D%20Automated%20Birtday%20Wisher/) | SMTP, Automation, Scheduling |
+| 33 | [Kanye Quotes App & ISS Overhead Notifier](./Day-33%7D%20Kanye%20Quotes%20App%20%26%20ISS%20OverHead%20Notifier/) |  REST API, Tkinter GUI, SMTP|
 
 ## Running a project
 

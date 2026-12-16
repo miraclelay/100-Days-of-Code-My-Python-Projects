@@ -107,7 +107,7 @@ flowchart LR
 | 32 | [Automated Birthday Wisher](./Intermediate%2B/Day-32%7D%20Automated%20Birtday%20Wisher/) | SMTP, Automation, Scheduling |
 | 33 | [Kanye Quotes App & ISS Overhead Notifier](./Intermediate%2B/Day-33%7D%20Kanye%20Quotes%20App%20%26%20ISS%20OverHead%20Notifier/) | REST API, Tkinter GUI, SMTP |
 | 34 | [Quizzler App](./Intermediate%2B/Day-34%7D%20Quizzler%20App/) | REST API, Tkinter GUI, Object-Oriented Programming |
-| 35 | [Daily Rain Alert](./Day-35/) | OpenWeather, Twilio, GitHub Actions |
+| 35 | [Daily Rain Alert](./Day-35%7D%20Daily%20Rain%20Alert/) | OpenWeather & Twilio APIs, GitHub Actions, Environment Variables |
 
 ## Running a project
 

@@ -108,7 +108,7 @@ flowchart LR
 | 33 | [Kanye Quotes App & ISS Overhead Notifier](./Intermediate%2B/Day-33%7D%20Kanye%20Quotes%20App%20%26%20ISS%20OverHead%20Notifier/) | REST API, Tkinter GUI, SMTP |
 | 34 | [Quizzler App](./Intermediate%2B/Day-34%7D%20Quizzler%20App/) | REST API, Tkinter GUI, Object-Oriented Programming |
 | 35 | [Daily Rain Alert](./Intermediate%2B/Day-35%7D%20Daily%20Rain%20Alert/) | OpenWeather & Twilio APIs, GitHub Actions, Environment Variables |
-| 36 | [Stock Trading News Alert](./Intermediate%2B/Day-36%7D%20Stock%20Trading%20News%20Alert/) | REST API Integration, Threshold-Based Alerts, Twilio$Telegram Messaging APIs |
+| 36 | [Stock Trading News Alert](./Intermediate%2B/Day-36%7D%20Stock%20Trading%20News%20Alert/) | REST API Integration, Threshold-Based Alerts, Twilio&Telegram Messaging APIs |
 
 ## Running a project
 

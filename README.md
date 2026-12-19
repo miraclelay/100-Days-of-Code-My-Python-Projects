@@ -109,6 +109,7 @@ flowchart LR
 | 34 | [Quizzler App](./Intermediate%2B/Day-34%7D%20Quizzler%20App/) | REST API, Tkinter GUI, Object-Oriented Programming |
 | 35 | [Daily Rain Alert](./Intermediate%2B/Day-35%7D%20Daily%20Rain%20Alert/) | OpenWeather & Twilio APIs, GitHub Actions, Environment Variables |
 | 36 | [Stock Trading News Alert](./Intermediate%2B/Day-36%7D%20Stock%20Trading%20News%20Alert/) | REST API Integration, Threshold-Based Alerts, Twilio&Telegram Messaging APIs |
+| 37 | [Habit Tracking Project](./Intermediate%2B/Day-37%7D%20Habit%20Tracking%20Project/) | Pixela REST API, HTTP POST/PUT/DELETE, API Token Authentication |
 
 ## Running a project
 
